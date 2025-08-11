@@ -1,6 +1,6 @@
 **Repository Setup:**
 ```shell
-git clone https://github.com/GGregoryKK/TestJ.git
+git clone https://github.com/GGregoryKK/testM.git
 cd testM
 ```
 **Dependency Installation**
